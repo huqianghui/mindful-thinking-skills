@@ -51,6 +51,10 @@
 | "做几个预测" | 写一个月内能揭晓的预测并给概率，到期揭晓，统计各档命中率，看自己是过度自信还是不够自信 |
 | "训练回顾" | 各层练了几次、哪些达标、校准表、实战里的弱项有没有改善 |
 
+### 本周指导：把两面连起来
+
+说"本周指导"（也适合每周定时跑一次），它会读你的实战、训练和觉察记录，写一份这周的指导：上周做了什么；推荐本周主题和理由（到期的回看优先，其次是反复出现的待深想）；**针对这个主题**写出六层各从哪里入手；本周训练练哪一层、怎么用这个主题当素材；到期要回看的判断。第一行是一句摘要，方便接到通知里。
+
 训练记录按月存一个文件，顶部有"进度"：计划走到第几周、本周重点、待练的弱项、待揭晓的预测。
 
 ## 安装
@@ -104,6 +108,7 @@ $skill-installer install https://github.com/huqianghui/mindful-thinking-skills/t
 - "回看一下今天的念头" / "这周的觉察回顾"
 - "帮我想清楚要不要换个方向" / "本周深度思考" / "快速过一下这个问题"
 - "回看上次那个判断" / "月度回看"
+- "本周指导" / "这周想什么"
 - "练一下深度思考" / "读书思考：刚读完《系统之美》第二章" / "开始三十天训练" / "做几个预测" / "训练回顾"
 
 也可以显式调用：Claude Code 里用 `/mindful-awareness`、`/deep-thinking`，Codex 里用 `$mindful-awareness`、`$deep-thinking`。
@@ -141,6 +146,7 @@ skills/deep-thinking/
   SKILL.md                            一体两面的入口；实战六层、快速模式、教练反馈、记录、回看
   references/toolkit.md               各层问题库、偏差清单、决策工具、延伸阅读
   references/training.md              训练：六个专项练习、读书七问、校准、训练计划与回顾、题库
+  references/weekly-guide.md          本周指导：读记录、怎么判断、指导的格式
   templates/thinking-journal.md       思考记录模板（完整版与快速版）
 scripts/install.sh                    软链接到本机各 agent 的 skills 目录
 scripts/package.sh                    打包 Claude Desktop 用的 zip
