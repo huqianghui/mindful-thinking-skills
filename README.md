@@ -30,7 +30,7 @@
 2. **定义**：真正的问题是什么？改写成一句可以回答的话，定下成功标准。
 3. **质疑**：我凭什么认为自己是对的？假设、最强的反方、替代解释、偏差。
 4. **建模**：背后的结构是什么？变量、反馈、激励、历史。
-5. **推演**：列选项（包括"什么都不做"），你定权重、它打分，再做敏感度检查、事前验尸、二阶效应，选出相对最优解，写明依赖的假设、置信度、一周内的最小验证、改判信号和回看日期。
+5. **推演**：列选项（包括"什么都不做"），你定权重、它打分，再做敏感度检查、失败预演、二阶效应，选出相对最优解，写明依赖的假设、置信度、一周内的最小验证、改判信号和回看日期。
 6. **反思**：我是怎么想出来的，下次要改什么；最后给一句教练反馈——这次最弱的是哪一层。到了回看日期再回来复盘。
 
 时间少就说"快速过一下"：五个问题、五分钟，留一份简版记录。
@@ -178,7 +178,7 @@ scripts/package.sh                    打包 Claude Desktop 用的 zip
 
 ### deep-thinking 用到的方法
 
-- **事前验尸**（pre-mortem）：Gary Klein, [Performing a Project Premortem](https://hbr.org/2007/09/performing-a-project-premortem)，*Harvard Business Review*，2007
+- **失败预演**（pre-mortem）：Gary Klein, [Performing a Project Premortem](https://hbr.org/2007/09/performing-a-project-premortem)，*Harvard Business Review*，2007
 - **10 / 10 / 10**：Suzy Welch, [*10-10-10: A Life-Transforming Idea*](https://www.goodreads.com/en/book/show/6314637-10-10-10)（2009）
 - **单向门与双向门**：Jeff Bezos, [2016 Letter to Shareholders](https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders)
 - **反过来想**（inversion）：查理·芒格常用的思路，源自数学家雅可比的"反过来，总是反过来"
