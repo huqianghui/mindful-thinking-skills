@@ -1,0 +1,14 @@
+{
+  "name": "mindful-thinking",
+  "description": "觉察与深度思考：静坐的觉察带进日常，六层思考循环剖析问题。",
+  "owner": {
+    "name": "huqianghui"
+  },
+  "plugins": [
+    {
+      "name": "mindful-thinking",
+      "source": "./",
+      "description": "mindful-awareness（觉察练习）与 deep-thinking（深度思考）两个 skill。"
+    }
+  ]
+}

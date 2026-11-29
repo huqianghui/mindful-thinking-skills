@@ -1,0 +1,7 @@
+{
+  "name": "mindful-thinking",
+  "description": "觉察与深度思考两个 skill：mindful-awareness 把静坐里只观察、不评判的功夫带进日常，deep-thinking 按六层思考循环陪你一步步剖析问题、得出相对最优解。",
+  "version": "1.0.0",
+  "author": { "name": "huqianghui" },
+  "license": "MIT"
+}
