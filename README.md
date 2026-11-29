@@ -30,7 +30,7 @@
 2. **定义**：真正的问题是什么？改写成一句可以回答的话，定下成功标准。
 3. **质疑**：我凭什么认为自己是对的？假设、最强的反方、替代解释、偏差。
 4. **建模**：背后的结构是什么？变量、反馈、激励、历史。
-5. **推演**：列选项（包括"什么都不做"），你定权重、它打分，再做敏感度检查、失败预演、二阶效应，选出相对最优解，写明依赖的假设、置信度、一周内的最小验证、改判信号和回看日期。
+5. **推演**：列选项（包括"什么都不做"），你定权重、它打分，再做翻转点检查、失败预演、连锁影响，选出相对最优解，写明依赖的假设、置信度、一周内的最小验证、改判信号和回看日期。
 6. **反思**：我是怎么想出来的，下次要改什么；最后给一句教练反馈——这次最弱的是哪一层。到了回看日期再回来复盘。
 
 时间少就说"快速过一下"：五个问题、五分钟，留一份简版记录。
@@ -180,9 +180,9 @@ scripts/package.sh                    打包 Claude Desktop 用的 zip
 
 - **失败预演**（pre-mortem）：Gary Klein, [Performing a Project Premortem](https://hbr.org/2007/09/performing-a-project-premortem)，*Harvard Business Review*，2007
 - **10 / 10 / 10**：Suzy Welch, [*10-10-10: A Life-Transforming Idea*](https://www.goodreads.com/en/book/show/6314637-10-10-10)（2009）
-- **单向门与双向门**：Jeff Bezos, [2016 Letter to Shareholders](https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders)
+- **撤得回与撤不回的决定**（two-way door / one-way door）：Jeff Bezos, [2016 Letter to Shareholders](https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders)
 - **反过来想**（inversion）：查理·芒格常用的思路，源自数学家雅可比的"反过来，总是反过来"
-- **意识形态图灵测试**：Bryan Caplan 提出，把反方讲到持反方观点的人认可为止；L3 反方练习的评分标准
+- **对方认可的反方**（ideological Turing test）：Bryan Caplan 提出，把反方讲到持反方观点的人认可为止；L3 反方练习的评分标准
 
 这两个 skill 是练习的陪伴，不是心理治疗；遇到持续的强烈痛苦，请联系身边信任的人或专业的心理援助。
 
